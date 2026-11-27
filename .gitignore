@@ -1,0 +1,12 @@
+# Files a student makes while working. They stay in the codespace but never show as changes to commit.
+.Rhistory
+.RData
+.Rproj.user/
+Rplots.pdf
+# Data files uploaded from Blackboard, and charts saved with ggsave(). Course files tracked here are unaffected.
+*.csv
+*.xlsx
+*.png
+# The two course data files that ship with the template are tracked; the rules below do not apply to them.
+!nms-steam-monthly-players-2016-2026.csv
+!nms-x-monthly-2016-2021.csv
